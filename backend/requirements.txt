@@ -1,0 +1,6 @@
+fastapi>=0.109.0
+uvicorn>=0.27.0
+numpy>=2.0.0
+pandas>=2.2.0
+fastdtw>=0.3.4
+scipy>=1.14.0
